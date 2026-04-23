@@ -2,7 +2,7 @@ import React from 'react'
 import logo from '../images/logo.webp'
 import { FaRegUser } from "react-icons/fa6";
 import { FiKey } from "react-icons/fi";
-
+import { NavLink } from 'react-router-dom';
 function Navbar() {
   return (
     <div>
@@ -16,23 +16,21 @@ function Navbar() {
           </div>
 
           <div className="links" style={{ justifyContent: 'center' }}>
-            <ul class="navbar-nav">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Doctors</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Services</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Appointment</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Contact</a>
-              </li>
-            </ul>
+            <div className='nav-link'>
+
+
+              <NavLink to='/Home' className='navl'>Home</NavLink>
+
+
+              <NavLink to='/Doctors'>Doctors</NavLink>
+
+
+              <NavLink to='/Service'>Service</NavLink>
+
+              <NavLink to='/Appoiment'>Appoiment</NavLink>
+
+              <NavLink to='/Contact'>Contact</NavLink>
+            </div>
           </div>
 
           <div className="btn">
